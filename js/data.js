@@ -5669,6 +5669,62 @@
     "photoSeed": "irwr-economy-cattle-breed-with-the-longest-horns",
     "photo": "images/records/IRWR-00413.jpg",
     "featured": false
+  },
+  {
+    "id": "IRWR-00414",
+    "title": "Largest Map of a Country Made from Sheep's Wool",
+    "category": "culture",
+    "holderName": "Lyazzat Atybai",
+    "country": "Kazakhstan",
+    "countryCode": "KAZ",
+    "date": "29 October 2026",
+    "status": "verified",
+    "description": "On 29 October 2026 in Astana, Kazakhstan, Kazakh ethno-designer, academician of the National Academy of Design and educator Lyazzat Atybai presented a 7-metre map of Kazakhstan made entirely of sheep's wool using traditional felt techniques. It was included in the World Book of Records for Asia and Africa under the auspices of GBR as the largest map of a country in the world made from sheep's wool. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00414.",
+    "photoSeed": "irwr-culture-largest-map-of-a-country-made-from-sheep-s-wool",
+    "photo": null,
+    "featured": false
+  },
+  {
+    "id": "IRWR-00415",
+    "title": "Largest Exhibition of Paintings Made from Sheep's Wool",
+    "category": "culture",
+    "holderName": "Lyazzat Atybai",
+    "country": "Kazakhstan",
+    "countryCode": "KAZ",
+    "date": "29 October 2026",
+    "status": "verified",
+    "description": "On 29 October 2026 in Astana, Kazakhstan, Kazakh ethno-designer Lyazzat Atybai presented an exhibition of 750 paintings created from sheep's wool in one place. The exhibition was included in the World Book of Records for Asia and Africa under the auspices of GBR. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00415.",
+    "photoSeed": "irwr-culture-largest-exhibition-of-paintings-made-from-sheep",
+    "photo": null,
+    "featured": false
+  },
+  {
+    "id": "IRWR-00416",
+    "title": "One of the Oldest and Lowest-Lying Cities in the World",
+    "category": "architecture",
+    "holderName": "Jericho",
+    "country": "Palestine",
+    "countryCode": "",
+    "date": "2026",
+    "status": "verified",
+    "description": "Jericho, located in Palestine near the Jordan River, is one of the oldest cities in the world. Situated approximately 250 metres below sea level, it is also one of the lowest-lying cities on Earth. Registered in GBR in 2026. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00416.",
+    "photoSeed": "irwr-architecture-one-of-the-oldest-and-lowest-lying-cities-",
+    "photo": null,
+    "featured": false
+  },
+  {
+    "id": "IRWR-00417",
+    "title": "Highest-Grossing Concert Tour by a Male Solo Artist",
+    "category": "culture",
+    "holderName": "The Weeknd",
+    "country": "Canada",
+    "countryCode": "CAN",
+    "date": "2026",
+    "status": "verified",
+    "description": "GBR included Canadian singer The Weeknd in its World Records Register for the highest-grossing concert tour by a male solo artist in history. His After Hours til Dawn tour earned more than 1.3 billion USD in ticket revenue and sold over 9 million tickets across 176 concerts in 67 cities, 30 countries and 5 continents, surpassing the previous record held by Elton John. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00417.",
+    "photoSeed": "irwr-culture-highest-grossing-concert-tour-by-a-male-solo-ar",
+    "photo": null,
+    "featured": false
   }
 ];
 
