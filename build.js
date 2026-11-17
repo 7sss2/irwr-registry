@@ -1,6 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
+const vm = require('vm');
 const root = __dirname;
 
 const partials = {};
@@ -30,6 +31,15 @@ const pages = [
   { slug: 'admin',      src: 'admin.html',      title: 'GBR Admin',       page: 'admin',      scripts: [],
     description: 'IRWR internal administration.' },
 ];
+
+// Number of distinct countries in js/data.js, counted the same way as the home page stat row
+// (js/home.js), so hand-typed copy can't drift from the dataset.
+function countryCount() {
+  const sandbox = { window: {} };
+  vm.createContext(sandbox);
+  vm.runInContext(fs.readFileSync(path.join(root, 'js/data.js'), 'utf8'), sandbox);
+  return new Set(sandbox.window.IRWR_RECORDS.map((r) => r.country).filter(Boolean)).size;
+}
 
 const DEFAULT_DESCRIPTION = 'IRWR — International Register World Record. A verified, source-cited registry of world records.';
 
@@ -109,6 +119,7 @@ function build() {
   // decorative motion, so most pages never pay for the library at all.
   const threeScript = '<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" integrity="sha384-CI3ELBVUz9XQO+97x6nwMDPosPR5XvsxW2ua7N1Xeygeh1IxtgqtCkGfQY9WWdHu" crossorigin="anonymous" defer></script>';
 
+  const countries = countryCount();
   for (const p of pages) {
     const bodyPath = path.join(root, 'src/pages', p.src);
     if (!fs.existsSync(bodyPath)) continue;
@@ -128,7 +139,7 @@ function build() {
       BODY: body,
       PAGE_SCRIPTS: scripts,
     });
-    html = fill(html, { MARQUEE: partials.marquee, RULER: partials.ruler });
+    html = fill(html, { MARQUEE: partials.marquee, RULER: partials.ruler, COUNTRY_COUNT: countries });
     fs.writeFileSync(path.join(root, `${p.slug}.html`), html);
     console.log('built', `${p.slug}.html`);
   }
