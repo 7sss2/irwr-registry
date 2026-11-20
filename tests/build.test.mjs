@@ -26,4 +26,16 @@ for (const slug of slugs) {
     `index.html hero must say "across ${countries} countries"`);
 }
 
+// Every page carries the Cloudflare Web Analytics beacon, and the CSP lets it load and report.
+{
+  for (const slug of slugs) {
+    const html = readFileSync(`${slug}.html`, 'utf8');
+    assert.ok(html.includes('https://static.cloudflareinsights.com/beacon.min.js'),
+      `${slug}.html is missing the Cloudflare Web Analytics beacon`);
+  }
+  const csp = readFileSync('_headers', 'utf8').split('\n').find((l) => l.includes('Content-Security-Policy'));
+  assert.match(csp, /script-src[^;]*https:\/\/static\.cloudflareinsights\.com/, 'CSP script-src must allow the beacon');
+  assert.match(csp, /connect-src[^;]*https:\/\/cloudflareinsights\.com/, 'CSP connect-src must allow beacon reports');
+}
+
 console.log('build.test.mjs: all checks passed');
