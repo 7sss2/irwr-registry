@@ -5795,6 +5795,34 @@
     "photoSeed": "irwr-culture-most-traditional-kazakh-tubeteikes-handcrafted-",
     "photo": "images/records/IRWR-00422.jpg",
     "featured": false
+  },
+  {
+    "id": "IRWR-00423",
+    "title": "One of the Oldest Large-Scale Water Management Systems in the World",
+    "category": "architecture",
+    "holderName": "Liangzhu water management system (Liangzhu, China)",
+    "country": "China",
+    "countryCode": "CHN",
+    "date": "2026",
+    "status": "verified",
+    "description": "The hydraulic system of Liangzhu, China, is one of the oldest known large-scale water management and irrigation systems in human history. More than 5,100 years ago a network of dams, canals and water-control structures already managed water for the ancient communities of Liangzhu. Featured by GBR in November 2026. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00423.",
+    "photoSeed": "irwr-architecture-one-of-the-oldest-large-scale-water-manage",
+    "photo": null,
+    "featured": false
+  },
+  {
+    "id": "IRWR-00424",
+    "title": "Most Powerful Nuclear Icebreaker in the World",
+    "category": "transport",
+    "holderName": "Nuclear icebreaker Arktika (Russia)",
+    "country": "Russia",
+    "countryCode": "RUS",
+    "date": "2026",
+    "status": "verified",
+    "description": "The nuclear-powered icebreaker Arktika, built in Russia, is one of the greatest achievements of modern shipbuilding and nuclear technology. With a power of about 80,000 horsepower it can break through ice about 3 metres thick, opening navigation routes through some of the harshest waters on Earth. Featured by GBR in November 2026. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00424.",
+    "photoSeed": "irwr-transport-most-powerful-nuclear-icebreaker-in-the-world",
+    "photo": null,
+    "featured": false
   }
 ];
 
