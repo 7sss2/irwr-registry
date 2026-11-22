@@ -31,7 +31,7 @@ assert.deepEqual(new Set(featured.map((r) => r.category)), new Set(['culture', '
 assert.equal(IRWR.byId('IRWR-00001').id, 'IRWR-00001');
 assert.equal(IRWR.byId('IRWR-99999'), undefined);
 
-const expectedCounts = { sport: 46, economy: 42, culture: 88, education: 47, transport: 56, cooking: 14, architecture: 52, military: 23, humanbody: 9, extreme: 36 };
+const expectedCounts = { sport: 46, economy: 42, culture: 87, education: 47, transport: 56, cooking: 14, architecture: 53, military: 23, humanbody: 9, extreme: 36 };
 expectedSlugs.forEach((slug) => assert.equal(IRWR.byCategory(slug).length, expectedCounts[slug], `${slug} should have ${expectedCounts[slug]} records`));
 
 // Every record must carry its GBR provenance, not imply IRWR's own discovery.
@@ -42,7 +42,7 @@ const byCountry = IRWR.groupBy('country');
 assert.equal(Object.values(byCountry).reduce((sum, arr) => sum + arr.length, 0), 413);
 
 const catFiltered = IRWR.filterRecords(IRWR_RECORDS, { category: 'culture' });
-assert.equal(catFiltered.length, 88);
+assert.equal(catFiltered.length, 87);
 assert.ok(catFiltered.every((r) => r.category === 'culture'));
 
 const queryFiltered = IRWR.searchRecords(IRWR_RECORDS, 'kazakhstan');
