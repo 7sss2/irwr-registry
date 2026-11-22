@@ -5725,6 +5725,62 @@
     "photoSeed": "irwr-culture-highest-grossing-concert-tour-by-a-male-solo-ar",
     "photo": null,
     "featured": false
+  },
+  {
+    "id": "IRWR-00418",
+    "title": "Long-Range Strike Unmanned Aerial Vehicle",
+    "category": "military",
+    "holderName": "AN-196 Liutyi",
+    "country": "Ukraine",
+    "countryCode": "UKR",
+    "date": "2026",
+    "status": "verified",
+    "description": "GBR included the Ukrainian AN-196 Liutyi unmanned aerial vehicle in its international register as a notable achievement in military aviation and modern unmanned technology, in the nomination \"long-range strike unmanned aerial vehicle\". The aircraft-type drone is about 4.4 metres long with a wingspan of about 6.7 metres, a range of more than 1,000 km, a cruising speed of about 150 km/h, a Hirth F-23 piston engine and, according to published data, a payload of up to 75 kg. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00418.",
+    "photoSeed": "irwr-military-long-range-strike-unmanned-aerial-vehicle",
+    "photo": null,
+    "featured": false
+  },
+  {
+    "id": "IRWR-00419",
+    "title": "World's Largest Carpet",
+    "category": "culture",
+    "holderName": "Sheikh Zayed Grand Mosque",
+    "country": "UAE",
+    "countryCode": "ARE",
+    "date": "2026",
+    "status": "verified",
+    "description": "The carpet of the Sheikh Zayed Grand Mosque in Abu Dhabi, United Arab Emirates, was created in Iran by 1,200 master artisans. It covers 5,630 square metres, has 2.5 billion knots and weighs 35 tonnes. It was officially recognised by GBR and entered into the GBR World Record Register as the largest carpet in the world. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00419.",
+    "photoSeed": "irwr-culture-world-s-largest-carpet",
+    "photo": null,
+    "featured": false
+  },
+  {
+    "id": "IRWR-00420",
+    "title": "Oldest Preserved Pile Carpet in the World",
+    "category": "culture",
+    "holderName": "Pazyryk Carpet",
+    "country": "Russia",
+    "countryCode": "RUS",
+    "date": "2026",
+    "status": "verified",
+    "description": "The Pazyryk Carpet, discovered in the burial mounds of the Altai, dates back to the 5th-4th centuries BC: about 2,500 years old and older than ancient Rome, with more than 1,250,000 hand-tied knots. A masterpiece of the ancient nomadic civilisation of Eurasia, it was officially recognised by GBR as the oldest preserved pile carpet in the world and entered into its world record register. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00420.",
+    "photoSeed": "irwr-culture-oldest-preserved-pile-carpet-in-the-world",
+    "photo": null,
+    "featured": false
+  },
+  {
+    "id": "IRWR-00421",
+    "title": "World's Tallest Guitar-Shaped Hotel Tower",
+    "category": "architecture",
+    "holderName": "Hard Rock Guitar Tower (Hard Rock International)",
+    "country": "USA",
+    "countryCode": "USA",
+    "date": "2026",
+    "status": "verified",
+    "description": "GBR included the Hard Rock Guitar Tower in Las Vegas, Nevada, USA, in its international register of outstanding achievements as the tallest guitar-shaped hotel tower in the world. Developed by Hard Rock International, the tower has a planned height of 201 metres (660 feet) and 42 floors, turning the shape of an electric guitar into a skyscraper; its opening is planned for 2027. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00421.",
+    "photoSeed": "irwr-architecture-world-s-tallest-guitar-shaped-hotel-tower",
+    "photo": null,
+    "featured": false
   }
 ];
 
