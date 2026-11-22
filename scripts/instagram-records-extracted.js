@@ -315,4 +315,14 @@ module.exports = [
     description: 'GBR included the Hard Rock Guitar Tower in Las Vegas, Nevada, USA, in its international register of outstanding achievements as the tallest guitar-shaped hotel tower in the world. Developed by Hard Rock International, the tower has a planned height of 201 metres (660 feet) and 42 floors, turning the shape of an electric guitar into a skyscraper; its opening is planned for 2027.',
     sourceUrl: 'https://www.instagram.com/p/DftmxhNMX6g/',
   },
+  {
+    irwrId: 'IRWR-00422',
+    category: 'culture',
+    holderName: 'Kundyz Sarsekeyeva',
+    country: 'Kazakhstan',
+    date: '22 March 2025',
+    title: 'Most Traditional Kazakh Tubeteikes Handcrafted by Six Master Artisans',
+    description: 'On 22 March 2025 in Kazakhstan, six master artisans handcrafted 555 traditional Kazakh tubeteikes (skullcaps). The achievement was registered in GBR (Global Best of Records), the World Book of Records for Asia and Africa, as a record that preserves national traditions, celebrates craftsmanship and passes cultural heritage on to future generations.',
+    sourceUrl: 'https://www.instagram.com/globalbestrecords/',
+  },
 ];

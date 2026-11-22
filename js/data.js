@@ -5781,6 +5781,20 @@
     "photoSeed": "irwr-architecture-world-s-tallest-guitar-shaped-hotel-tower",
     "photo": null,
     "featured": false
+  },
+  {
+    "id": "IRWR-00422",
+    "title": "Most Traditional Kazakh Tubeteikes Handcrafted by Six Master Artisans",
+    "category": "culture",
+    "holderName": "Kundyz Sarsekeyeva",
+    "country": "Kazakhstan",
+    "countryCode": "KAZ",
+    "date": "22 March 2025",
+    "status": "verified",
+    "description": "On 22 March 2025 in Kazakhstan, six master artisans handcrafted 555 traditional Kazakh tubeteikes (skullcaps). The achievement was registered in GBR (Global Best of Records), the World Book of Records for Asia and Africa, as a record that preserves national traditions, celebrates craftsmanship and passes cultural heritage on to future generations. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00422.",
+    "photoSeed": "irwr-culture-most-traditional-kazakh-tubeteikes-handcrafted-",
+    "photo": "images/records/IRWR-00422.jpg",
+    "featured": false
   }
 ];
 

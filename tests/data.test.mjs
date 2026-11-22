@@ -7,7 +7,7 @@ vm.createContext(sandbox);
 vm.runInContext(readFileSync('js/data.js', 'utf8'), sandbox);
 const { IRWR_RECORDS, IRWR } = sandbox.window;
 
-assert.equal(IRWR_RECORDS.length, 413, 'expected 413 real GBR-sourced records (295 book records + 87 globalbestrecords.org news records + 31 Instagram records)');
+assert.equal(IRWR_RECORDS.length, 414, 'expected 414 real GBR-sourced records (295 book records + 87 globalbestrecords.org news records + 32 Instagram records)');
 assert.equal(IRWR.CATEGORIES.length, 10, 'expected 10 categories');
 const expectedSlugs = ['sport','economy','culture','education','transport','cooking','architecture','military','humanbody','extreme'];
 // Array.from() below normalizes the array to this module's realm before
@@ -31,7 +31,7 @@ assert.deepEqual(new Set(featured.map((r) => r.category)), new Set(['culture', '
 assert.equal(IRWR.byId('IRWR-00001').id, 'IRWR-00001');
 assert.equal(IRWR.byId('IRWR-99999'), undefined);
 
-const expectedCounts = { sport: 46, economy: 42, culture: 87, education: 47, transport: 56, cooking: 14, architecture: 53, military: 23, humanbody: 9, extreme: 36 };
+const expectedCounts = { sport: 46, economy: 42, culture: 88, education: 47, transport: 56, cooking: 14, architecture: 53, military: 23, humanbody: 9, extreme: 36 };
 expectedSlugs.forEach((slug) => assert.equal(IRWR.byCategory(slug).length, expectedCounts[slug], `${slug} should have ${expectedCounts[slug]} records`));
 
 // Every record must carry its GBR provenance, not imply IRWR's own discovery.
@@ -39,10 +39,10 @@ assert.ok(IRWR_RECORDS.every((r) => r.status === 'verified'), 'all real records 
 assert.ok(IRWR_RECORDS.every((r) => r.description.includes('Originally recognized by GBR')), 'description must credit GBR as the original source');
 
 const byCountry = IRWR.groupBy('country');
-assert.equal(Object.values(byCountry).reduce((sum, arr) => sum + arr.length, 0), 413);
+assert.equal(Object.values(byCountry).reduce((sum, arr) => sum + arr.length, 0), 414);
 
 const catFiltered = IRWR.filterRecords(IRWR_RECORDS, { category: 'culture' });
-assert.equal(catFiltered.length, 87);
+assert.equal(catFiltered.length, 88);
 assert.ok(catFiltered.every((r) => r.category === 'culture'));
 
 const queryFiltered = IRWR.searchRecords(IRWR_RECORDS, 'kazakhstan');
@@ -57,7 +57,7 @@ const page1 = IRWR.paginate(IRWR_RECORDS, 1, 10);
 assert.equal(page1.items.length, 10);
 assert.equal(page1.totalPages, 42);
 const lastPage = IRWR.paginate(IRWR_RECORDS, 42, 10);
-assert.equal(lastPage.items.length, 3);
+assert.equal(lastPage.items.length, 4);
 const pageOverflow = IRWR.paginate(IRWR_RECORDS, 99, 10);
 assert.equal(pageOverflow.page, 42, 'page number clamps to last valid page');
 
