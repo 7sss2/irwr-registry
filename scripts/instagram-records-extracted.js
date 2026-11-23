@@ -321,8 +321,8 @@ module.exports = [
     holderName: 'Kundyz Sarsekeyeva',
     country: 'Kazakhstan',
     date: '22 March 2025',
-    title: 'Most Traditional Kazakh Tubeteikes Handcrafted by Six Master Artisans',
-    description: 'On 22 March 2025 in Kazakhstan, six master artisans handcrafted 555 traditional Kazakh tubeteikes (skullcaps). The achievement was registered in GBR (Global Best of Records), the World Book of Records for Asia and Africa, as a record that preserves national traditions, celebrates craftsmanship and passes cultural heritage on to future generations.',
+    title: 'Most Traditional Kazakh Tubeteikes Handcrafted by Sixty Master Artisans',
+    description: 'On 22 March 2025 in Kazakhstan, sixty master artisans handcrafted 555 traditional Kazakh tubeteikes (skullcaps). The achievement was registered in GBR (Global Best of Records), the World Book of Records for Asia and Africa, as a record that preserves national traditions, celebrates craftsmanship and passes cultural heritage on to future generations.',
     sourceUrl: 'https://www.instagram.com/globalbestrecords/',
   },
   {
