@@ -5823,6 +5823,48 @@
     "photoSeed": "irwr-transport-most-powerful-nuclear-icebreaker-in-the-world",
     "photo": null,
     "featured": false
+  },
+  {
+    "id": "IRWR-00425",
+    "title": "First Release of a Lightweight Torpedo from an Unmanned Aerial Vehicle",
+    "category": "military",
+    "holderName": "Bayraktar AKINCI and ROKETSAN ORKA (Turkey)",
+    "country": "Turkey",
+    "countryCode": "TUR",
+    "date": "22 November 2026",
+    "status": "verified",
+    "description": "On 22 November 2026, during a test over the Gulf of Saros, Turkey's Bayraktar AKINCI unmanned combat aerial vehicle successfully released the ORKA next-generation lightweight torpedo developed by the Turkish defence manufacturer ROKETSAN. It is the first publicly documented successful release of a lightweight torpedo from an unmanned aerial platform, entered into the GBR register as a world military technology record. Featured by GBR in November 2026. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00425.",
+    "photoSeed": "irwr-military-first-release-of-a-lightweight-torpedo-from-an",
+    "photo": null,
+    "featured": false
+  },
+  {
+    "id": "IRWR-00426",
+    "title": "Most Overtakes in a Formula 1 Grand Prix",
+    "category": "sport",
+    "holderName": "Formula 1 Las Vegas Grand Prix 2026",
+    "country": "USA",
+    "countryCode": "USA",
+    "date": "21 November 2026",
+    "status": "verified",
+    "description": "On 21 November 2026, during the Formula 1 Las Vegas Grand Prix, drivers recorded 352 overtakes and 35 lead changes, figures confirmed at the official FIA post-race press conference. GBR registered this outstanding sporting achievement in its international record register. Featured by GBR in November 2026. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00426.",
+    "photoSeed": "irwr-sport-most-overtakes-in-a-formula-1-grand-prix",
+    "photo": null,
+    "featured": false
+  },
+  {
+    "id": "IRWR-00427",
+    "title": "Most Drones Neutralized Simultaneously by an Electromagnetic Defence System",
+    "category": "military",
+    "holderName": "ASELSAN EJDERHA (Turkey)",
+    "country": "Turkey",
+    "countryCode": "TUR",
+    "date": "2026",
+    "status": "verified",
+    "description": "Turkish defence technology company ASELSAN demonstrated the EJDERHA high-power electromagnetic defence system, reportedly neutralizing 51 unmanned aerial vehicles simultaneously in a single test. Unlike conventional air defence systems, EJDERHA uses directed electromagnetic energy to disrupt and disable drone electronics without missiles or conventional ammunition. Featured by GBR in November 2026. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00427.",
+    "photoSeed": "irwr-military-most-drones-neutralized-simultaneously-by-an-e",
+    "photo": null,
+    "featured": false
   }
 ];
 
