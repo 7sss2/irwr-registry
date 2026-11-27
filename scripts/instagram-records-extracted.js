@@ -365,14 +365,4 @@ module.exports = [
     description: 'On 21 November 2026, during the Formula 1 Las Vegas Grand Prix, drivers recorded 352 overtakes and 35 lead changes, figures confirmed at the official FIA post-race press conference. GBR registered this outstanding sporting achievement in its international record register. Featured by GBR in November 2026.',
     sourceUrl: 'https://www.instagram.com/p/DgDeQYuM1VF/',
   },
-  {
-    irwrId: 'IRWR-00427',
-    category: 'military',
-    holderName: 'ASELSAN EJDERHA (Turkey)',
-    country: 'Turkey',
-    date: '2026',
-    title: 'Most Drones Neutralized Simultaneously by an Electromagnetic Defence System',
-    description: 'Turkish defence technology company ASELSAN demonstrated the EJDERHA high-power electromagnetic defence system, reportedly neutralizing 51 unmanned aerial vehicles simultaneously in a single test. Unlike conventional air defence systems, EJDERHA uses directed electromagnetic energy to disrupt and disable drone electronics without missiles or conventional ammunition. Featured by GBR in November 2026.',
-    sourceUrl: 'https://www.instagram.com/p/DgILDM1MXEe/',
-  },
 ];

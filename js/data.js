@@ -5851,20 +5851,6 @@
     "photoSeed": "irwr-sport-most-overtakes-in-a-formula-1-grand-prix",
     "photo": null,
     "featured": false
-  },
-  {
-    "id": "IRWR-00427",
-    "title": "Most Drones Neutralized Simultaneously by an Electromagnetic Defence System",
-    "category": "military",
-    "holderName": "ASELSAN EJDERHA (Turkey)",
-    "country": "Turkey",
-    "countryCode": "TUR",
-    "date": "2026",
-    "status": "verified",
-    "description": "Turkish defence technology company ASELSAN demonstrated the EJDERHA high-power electromagnetic defence system, reportedly neutralizing 51 unmanned aerial vehicles simultaneously in a single test. Unlike conventional air defence systems, EJDERHA uses directed electromagnetic energy to disrupt and disable drone electronics without missiles or conventional ammunition. Featured by GBR in November 2026. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00427.",
-    "photoSeed": "irwr-military-most-drones-neutralized-simultaneously-by-an-e",
-    "photo": null,
-    "featured": false
   }
 ];
 
