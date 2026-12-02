@@ -5851,6 +5851,62 @@
     "photoSeed": "irwr-sport-most-overtakes-in-a-formula-1-grand-prix",
     "photo": null,
     "featured": false
+  },
+  {
+    "id": "IRWR-00427",
+    "title": "Largest Scientifically Documented War Between Ant Supercolonies",
+    "category": "education",
+    "holderName": "Argentine ant supercolonies at Lake Hodges (California, USA)",
+    "country": "USA",
+    "countryCode": "USA",
+    "date": "2004",
+    "status": "verified",
+    "description": "In 2004, two giant supercolonies of Argentine ants fought a territorial war near Lake Hodges, California, USA. Scientists led by David A. Holway documented six months of conflict and estimated more than 15 million casualties. This scientifically documented confrontation was entered into the GBR world record register as part of the GBR Records of the Animal Kingdom series prepared for the 2027 GBR edition. Featured by GBR in December 2026. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00427.",
+    "photoSeed": "irwr-education-largest-scientifically-documented-war-between",
+    "photo": null,
+    "featured": false
+  },
+  {
+    "id": "IRWR-00428",
+    "title": "One of the World's First Armed Stationary Security Robots",
+    "category": "military",
+    "holderName": "Samsung Techwin SGR-A1 (South Korea)",
+    "country": "South Korea",
+    "countryCode": "KOR",
+    "date": "2006",
+    "status": "verified",
+    "description": "Development of robotic border sentries in South Korea began in 2003, and in 2006 Samsung Techwin introduced the SGR-A1, one of the world's pioneering armed stationary security robots. It detects targets up to 2 km away by day and 1 km at night with thermal imaging and motion detection, automatically detects and tracks targets, and is armed with a 5.56 mm K3 machine gun; it is operated remotely and firing is controlled by a human. In June 2010 two units began experimental duty near the Korean Demilitarized Zone. Registered in the GBR World Register, the World Book of Records for Asia and Africa. Featured by GBR in December 2026. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00428.",
+    "photoSeed": "irwr-military-one-of-the-world-s-first-armed-stationary-secu",
+    "photo": null,
+    "featured": false
+  },
+  {
+    "id": "IRWR-00429",
+    "title": "Largest Documented Ant Supercolony",
+    "category": "education",
+    "holderName": "European supercolony of the Argentine ant (Linepithema humile)",
+    "country": "International",
+    "countryCode": "",
+    "date": "2026",
+    "status": "verified",
+    "description": "The European supercolony of the Argentine ant (Linepithema humile) extends over 6,000 kilometres across Southern Europe, uniting millions of nests in one social system. It is the largest documented ant supercolony and opens GBR's new international series GBR 2027 — Records of the Animal Kingdom, dedicated to the most extraordinary records of insects and mammals. Featured by GBR in December 2026. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00429.",
+    "photoSeed": "irwr-education-largest-documented-ant-supercolony",
+    "photo": null,
+    "featured": false
+  },
+  {
+    "id": "IRWR-00430",
+    "title": "World Auction Record for a Bracelet (2010)",
+    "category": "culture",
+    "holderName": "Cartier Panther bracelet of the Duchess of Windsor (Jeanne Toussaint)",
+    "country": "France",
+    "countryCode": "FRA",
+    "date": "30 November 2010",
+    "status": "verified",
+    "description": "In 1952, under the artistic direction of Jeanne Toussaint, Cartier created an articulated Panther bracelet for the Duchess of Windsor, crafted in platinum and gold and decorated with diamonds, black onyx and emerald eyes. On 30 November 2010 the bracelet was sold at Sotheby's London for US$7,043,203, setting a world auction record for a bracelet at that time. GBR recognises this masterpiece for its exceptional artistic design, historical significance, extraordinary craftsmanship and record-breaking auction value. Featured by GBR in November 2026. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00430.",
+    "photoSeed": "irwr-culture-world-auction-record-for-a-bracelet-2010",
+    "photo": null,
+    "featured": false
   }
 ];
 
