@@ -5851,6 +5851,34 @@
     "photoSeed": "irwr-sport-most-overtakes-in-a-formula-1-grand-prix",
     "photo": null,
     "featured": false
+  },
+  {
+    "id": "IRWR-00431",
+    "title": "Pen Sold for 58 Million Yuan at a Charity Auction (2010)",
+    "category": "culture",
+    "holderName": "Tibaldi Fulgor Nocturnus (Tibaldi, Florence, Italy)",
+    "country": "Italy",
+    "countryCode": "ITA",
+    "date": "2010",
+    "status": "verified",
+    "description": "Founded in Florence, Italy, in 1916 by Giuseppe Tibaldi, the Tibaldi brand became famous for its fine writing instruments; in 2009 it became part of the Italian Elmo & Montegrappa group, associated with the Aquila family. Its Fulgor Nocturnus pen features 2,197 precious stones, including black diamonds and rubies, set in an 18-karat gold design. In 2010 it was reportedly sold at a charity auction in Shanghai for 58 million Chinese yuan, approximately €6.3 million. Entered into GBR (Global Best of Records), the World Book of Records for Asia and Africa. Featured by GBR in December 2026. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00431.",
+    "photoSeed": "irwr-culture-pen-sold-for-58-million-yuan-at-a-charity-aucti",
+    "photo": null,
+    "featured": false
+  },
+  {
+    "id": "IRWR-00432",
+    "title": "Auction Record for a Chanel Shopping Basket Bag (2025)",
+    "category": "culture",
+    "holderName": "Chanel shopping basket handbag by Karl Lagerfeld (2014 collection)",
+    "country": "France",
+    "countryCode": "FRA",
+    "date": "11 December 2025",
+    "status": "verified",
+    "description": "In 2014, Karl Lagerfeld presented a Chanel collection inspired by a supermarket; among its most unusual creations was a shopping basket handbag made of silver and black lambskin leather with an intricate chain-like structure. On 11 December 2025 this rare runway piece was sold at Christie's in New York for US$152,400, more than ten times the lower estimate of US$15,000–20,000. Its rarity, runway history, creative design and appeal to collectors turned an everyday shopping basket into a highly desirable fashion collectible. This auction record is registered in the GBR World Register. Featured by GBR in December 2026. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00432.",
+    "photoSeed": "irwr-culture-auction-record-for-a-chanel-shopping-basket-bag",
+    "photo": null,
+    "featured": false
   }
 ];
 
