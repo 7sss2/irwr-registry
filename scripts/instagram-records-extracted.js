@@ -365,4 +365,14 @@ module.exports = [
     description: 'On 21 November 2026, during the Formula 1 Las Vegas Grand Prix, drivers recorded 352 overtakes and 35 lead changes, figures confirmed at the official FIA post-race press conference. GBR registered this outstanding sporting achievement in its international record register. Featured by GBR in November 2026.',
     sourceUrl: 'https://www.instagram.com/p/DgDeQYuM1VF/',
   },
+  {
+    irwrId: 'IRWR-00433',
+    category: 'transport',
+    holderName: 'ACCO Super Bulldozer (Italy)',
+    country: 'Italy',
+    date: '1980',
+    title: 'World\'s Largest Custom-Built Crawler Bulldozer',
+    description: 'Built in Italy in 1980 specifically for a major land-development project in Libya, the ACCO Super Bulldozer is a 183-tonne engineering giant with 1,350 HP. Powered by two Caterpillar diesel engines, it featured a 7-metre-wide blade with a capacity of approximately 25.5 m³. International political tensions and trade restrictions prevented its delivery to Libya, so the bulldozer never fulfilled its original mission. Only one machine was ever built; in 2012 its engines were restarted and it moved under its own power onto a transport trailer. GBR registered it as the world\'s largest custom-built crawler bulldozer that never fulfilled its original mission due to political restrictions. Featured by GBR in December 2026.',
+    sourceUrl: 'https://www.instagram.com/p/DgfzbETtotQ/',
+  },
 ];

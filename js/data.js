@@ -5851,6 +5851,20 @@
     "photoSeed": "irwr-sport-most-overtakes-in-a-formula-1-grand-prix",
     "photo": null,
     "featured": false
+  },
+  {
+    "id": "IRWR-00433",
+    "title": "World's Largest Custom-Built Crawler Bulldozer",
+    "category": "transport",
+    "holderName": "ACCO Super Bulldozer (Italy)",
+    "country": "Italy",
+    "countryCode": "ITA",
+    "date": "1980",
+    "status": "verified",
+    "description": "Built in Italy in 1980 specifically for a major land-development project in Libya, the ACCO Super Bulldozer is a 183-tonne engineering giant with 1,350 HP. Powered by two Caterpillar diesel engines, it featured a 7-metre-wide blade with a capacity of approximately 25.5 m³. International political tensions and trade restrictions prevented its delivery to Libya, so the bulldozer never fulfilled its original mission. Only one machine was ever built; in 2012 its engines were restarted and it moved under its own power onto a transport trailer. GBR registered it as the world's largest custom-built crawler bulldozer that never fulfilled its original mission due to political restrictions. Featured by GBR in December 2026. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00433.",
+    "photoSeed": "irwr-transport-world-s-largest-custom-built-crawler-bulldoze",
+    "photo": null,
+    "featured": false
   }
 ];
 
