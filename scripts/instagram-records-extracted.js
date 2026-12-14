@@ -455,4 +455,14 @@ module.exports = [
     description: 'The highest officially recorded air temperature on Earth is +56.7°C, measured in Death Valley, California, USA, on 10 July 1913. Continental records: Africa +55.0°C (Kebili, Tunisia, 7 July 1931), Asia +53.9°C (Mitribah, Kuwait, 21 July 2016), Oceania +50.7°C (Oodnadatta, Australia, 2 January 1960), South America +48.9°C (Rivadavia, Argentina, 11 December 1905), Europe +48.8°C (Syracuse, Sicily, Italy, 11 August 2021). The +58.0°C once reported in El Azizia, Libya (1922), was invalidated by the WMO in 2012 due to measurement problems. These are air-temperature records, not ground-surface temperatures. Featured by GBR in November 2026.',
     sourceUrl: 'https://www.instagram.com/p/DgX2dqoszVk/',
   },
+  {
+    irwrId: 'IRWR-00436',
+    category: 'sport',
+    holderName: 'Yernat Rakhmetolla',
+    country: 'Kazakhstan',
+    date: '14 December 2026',
+    title: 'Longest Winter Cycling Marathon in Extreme Cold: 160 km in 17 Hours',
+    description: 'On 14 December 2026 in Astana, Kazakhstani television journalist, amateur cycling marathoner and traveller Yernat Rakhmetolla set a new world record in an extreme winter cycling marathon. He covered 160 kilometres in 17 consecutive hours, without stopping or resting, on a mountain bike with 26-inch wheels, with temperatures below −24°C and wind speeds of 5–7 metres per second. Featured by GBR in December 2026.',
+    sourceUrl: 'https://www.instagram.com/globalbestofrecords/',
+  },
 ];
