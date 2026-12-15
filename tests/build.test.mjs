@@ -39,3 +39,20 @@ for (const slug of slugs) {
 }
 
 console.log('build.test.mjs: all checks passed');
+
+// iOS Safari killed holders.html ("A problem repeatedly occurred"): ~400 holder cards, each with
+// two backface-visibility:hidden faces inside a perspective/preserve-3d context, forced hundreds of
+// GPU layers. The 3D flip and tilt must exist only on devices with a real hover pointer.
+{
+  const strip = (css) => css.replace(/@media[^{]*\(hover:\s*hover\)[^{]*\{(?:[^{}]*\{[^{}]*\})*[^{}]*\}/g, '');
+  const pages = strip(readFileSync('css/pages.css', 'utf8'));
+  const base = strip(readFileSync('css/base.css', 'utf8'));
+  for (const prop of ['backface-visibility', 'perspective:', 'preserve-3d']) {
+    assert.ok(![...pages.matchAll(/\.hcard[^{}]*\{([^}]*)\}/g)].some((m) => m[1].includes(prop)),
+      `.hcard rules use ${prop} outside a (hover:hover) media query`);
+  }
+  assert.ok(![...base.matchAll(/\.tilt[^{}]*\{([^}]*)\}/g)].some((m) => m[1].includes('preserve-3d')),
+    '.tilt uses preserve-3d outside a (hover:hover) media query');
+  assert.ok(/\.hcard\{[^}]*content-visibility:\s*auto/.test(pages), '.hcard should skip rendering off-screen cards');
+  assert.ok(readFileSync('js/main.js', 'utf8').includes("matchMedia('(hover: hover)"), 'initTilt must be skipped on touch devices');
+}

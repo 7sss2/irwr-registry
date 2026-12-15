@@ -108,7 +108,7 @@ body[data-page] nav.dnav a[data-page].active, body[data-page] .mnav a[data-page]
   .nav-toggle{display:flex;}
 }
 
-.tilt{transform-style:preserve-3d; transition:transform .15s ease-out;}
+@media (hover:hover) and (pointer:fine){ .tilt{transform-style:preserve-3d; transition:transform .15s ease-out;} }
 
 .bg-deco{position:fixed; inset:0; z-index:0; pointer-events:none; overflow:hidden; color:var(--ink-faint);}
 .bg-shape{position:absolute; width:180px; height:180px; opacity:.45; animation:bgSpin linear infinite;}

@@ -135,13 +135,20 @@
 
 /* holders: profile grid */
 .hgrid{display:grid; grid-template-columns:repeat(3,1fr); gap:22px; padding:40px 0 100px;}
-.hcard{position:relative; height:280px; perspective:900px; cursor:pointer;}
-.hcard .hface{position:absolute; inset:0; backface-visibility:hidden; transition:transform .5s ease; display:flex; flex-direction:column; justify-content:flex-end; padding:20px; background:var(--navy-2); color:#fff;}
+.hcard{position:relative; height:280px; cursor:pointer; content-visibility:auto; contain-intrinsic-size:auto 280px;}
+.hcard .hface{position:absolute; inset:0; display:flex; flex-direction:column; justify-content:flex-end; padding:20px; background:var(--navy-2); color:#fff;}
 .hcard .hph{position:absolute; inset:0; z-index:0;}
 .hcard .hph::after{content:''; position:absolute; inset:0; background:linear-gradient(0deg, rgba(13,17,25,0.85), transparent 60%);}
-.hcard .hback{transform:rotateY(180deg); background:var(--gold); color:var(--navy-2); justify-content:center; align-items:center; text-align:center;}
-.hcard:hover .hface:not(.hback),.hcard:focus-visible .hface:not(.hback){transform:rotateY(180deg);}
-.hcard:hover .hback,.hcard:focus-visible .hback{transform:rotateY(0deg);}
+.hcard .hback{display:none; background:var(--gold); color:var(--navy-2); justify-content:center; align-items:center; text-align:center;}
+/* The 3D flip lives only on devices with a real hover pointer: on iOS Safari ~400 cards with two
+   backface-hidden faces each forced hundreds of GPU layers and the tab crashed. Touch shows the front. */
+@media (hover:hover) and (pointer:fine){
+  .hcard{perspective:900px;}
+  .hcard .hface{backface-visibility:hidden; transition:transform .5s ease;}
+  .hcard .hback{display:flex; transform:rotateY(180deg);}
+  .hcard:hover .hface:not(.hback),.hcard:focus-visible .hface:not(.hback){transform:rotateY(180deg);}
+  .hcard:hover .hback,.hcard:focus-visible .hback{transform:rotateY(0deg);}
+}
 .hcard:focus-visible{outline:2px solid var(--gold); outline-offset:2px;}
 .hcard .hname{position:relative; z-index:1; font-size:18px; font-weight:600;}
 .hcard .hmeta{position:relative; z-index:1; font-size:12px; opacity:0.8;}
