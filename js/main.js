@@ -225,6 +225,8 @@ IRWR.initCounters = function (selector) {
 
 // CSS-perspective 3D tilt on hover, driven by cursor position
 IRWR.initTilt = function (selector) {
+  // touch screens have no cursor to follow, and 3D layers on hundreds of cards crash iOS Safari
+  if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
   document.querySelectorAll(selector).forEach((card) => {
     card.classList.add('tilt');
     card.addEventListener('mousemove', (e) => {
