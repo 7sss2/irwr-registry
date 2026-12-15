@@ -458,11 +458,11 @@ module.exports = [
   {
     irwrId: 'IRWR-00436',
     category: 'sport',
-    holderName: 'Yernat Rakhmetolla',
+    holderName: 'Ernat Rakhmetolla',
     country: 'Kazakhstan',
     date: '14 December 2026',
     title: 'Longest Winter Cycling Marathon in Extreme Cold: 160 km in 17 Hours',
-    description: 'On 14 December 2026 in Astana, Kazakhstani television journalist, amateur cycling marathoner and traveller Yernat Rakhmetolla set a new world record in an extreme winter cycling marathon. He covered 160 kilometres in 17 consecutive hours, without stopping or resting, on a mountain bike with 26-inch wheels, with temperatures below −24°C and wind speeds of 5–7 metres per second. Featured by GBR in December 2026.',
+    description: 'On 14 December 2026 in Astana, Kazakhstani television journalist, amateur cycling marathoner and traveller Ernat Rakhmetolla set a new world record in an extreme winter cycling marathon. He covered 160 kilometres in 17 consecutive hours, without stopping or resting, on a mountain bike with 26-inch wheels, with temperatures below −24°C and wind speeds of 5–7 metres per second. Featured by GBR in December 2026.',
     sourceUrl: 'https://www.instagram.com/globalbestofrecords/',
   },
 ];
