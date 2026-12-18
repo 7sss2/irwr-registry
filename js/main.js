@@ -116,8 +116,19 @@ document.addEventListener('DOMContentLoaded', () => {
       const record = IRWR.byId(link.dataset.id);
       if (record) IRWR.openRecordModal(record);
     });
+    // records.html?id=IRWR-00414 is the shareable link to a single record
+    const requestedId = new URLSearchParams(location.search).get('id');
+    if (requestedId) IRWR.openRecordModal(IRWR.byId(requestedId.trim().toUpperCase()));
   }
 });
+
+// Keeps the address bar pointing at the open record, so it can be copied and shared.
+function irwrSetRecordInUrl(id) {
+  const url = new URL(location.href);
+  if (id) url.searchParams.set('id', id);
+  else url.searchParams.delete('id');
+  history.replaceState(history.state, '', url);
+}
 
 // Dialog (Modal) authoring-practice basics that `aria-modal="true"` alone
 // doesn't give you: move focus in when it opens, keep Tab cycling inside
@@ -162,6 +173,7 @@ IRWR.openRecordModal = function (record) {
     <p class="irwr-modal-desc">${IRWR.escapeHtml(record.description)}</p>
   `;
   irwrActivateModal(overlay);
+  irwrSetRecordInUrl(record.id);
 };
 
 // A holder card can represent several records — list them, each opening its
@@ -194,6 +206,7 @@ IRWR.closeModal = function () {
   if (!overlay) return;
   overlay.querySelector('.irwr-modal')?.removeEventListener('keydown', irwrModalTrapTab);
   overlay.hidden = true;
+  irwrSetRecordInUrl(null);
   document.body.classList.remove('modal-open');
   if (irwrModalLastFocused && document.body.contains(irwrModalLastFocused)) irwrModalLastFocused.focus();
   irwrModalLastFocused = null;
