@@ -5681,7 +5681,7 @@
     "status": "verified",
     "description": "On 29 October 2026 in Astana, Kazakhstan, Kazakh ethno-designer, academician of the National Academy of Design and educator Lyazzat Atybai presented a 7-metre map of Kazakhstan made entirely of sheep's wool using traditional felt techniques. It was included in the World Book of Records for Asia and Africa under the auspices of GBR as the largest map of a country in the world made from sheep's wool. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00414.",
     "photoSeed": "irwr-culture-largest-map-of-a-country-made-from-sheep-s-wool",
-    "photo": null,
+    "photo": "images/records/IRWR-00414.jpg",
     "featured": false
   },
   {
@@ -5695,7 +5695,7 @@
     "status": "verified",
     "description": "On 29 October 2026 in Astana, Kazakhstan, Kazakh ethno-designer Lyazzat Atybai presented an exhibition of 750 paintings created from sheep's wool in one place. The exhibition was included in the World Book of Records for Asia and Africa under the auspices of GBR. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00415.",
     "photoSeed": "irwr-culture-largest-exhibition-of-paintings-made-from-sheep",
-    "photo": null,
+    "photo": "images/records/IRWR-00415.jpg",
     "featured": false
   },
   {
