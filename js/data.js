@@ -5991,6 +5991,20 @@
     "photoSeed": "irwr-sport-longest-winter-cycling-marathon-in-extreme-cold-1",
     "photo": "images/records/IRWR-00436.jpg",
     "featured": false
+  },
+  {
+    "id": "IRWR-00437",
+    "title": "Istanbul Airport: 84.44 Million Passengers in 2025",
+    "category": "transport",
+    "holderName": "Istanbul Airport",
+    "country": "Turkey",
+    "countryCode": "TUR",
+    "date": "2026",
+    "status": "verified",
+    "description": "Istanbul Airport is one of the largest and most impressive aviation hubs in Europe and the world. In 2025 it welcomed 84.44 million passengers, connecting more than 330 destinations across 120 countries. Covering 76.5 million square metres, the airport features five runways and the capacity to handle up to 148 aircraft movements per hour. Featured by GBR in December 2026. Originally recognized by GBR (Global Best of Records). Registered in IRWR under ID IRWR-00437.",
+    "photoSeed": "irwr-transport-istanbul-airport-84-44-million-passengers-in-",
+    "photo": null,
+    "featured": false
   }
 ];
 

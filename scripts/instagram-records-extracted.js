@@ -465,4 +465,14 @@ module.exports = [
     description: 'On 14 December 2026 in Astana, Kazakhstani television journalist, amateur cycling marathoner and traveller Ernat Rakhmetolla set a new world record in an extreme winter cycling marathon. He covered 160 kilometres non-stop on a track bicycle in 17 hours and 5 minutes, with temperatures of −22°C to −24°C and wind speeds of 5–7 metres per second. Featured by GBR in December 2026.',
     sourceUrl: 'https://www.instagram.com/globalbestofrecords/',
   },
+  {
+    irwrId: 'IRWR-00437',
+    category: 'transport',
+    holderName: 'Istanbul Airport',
+    country: 'Turkey',
+    date: '2026',
+    title: 'Istanbul Airport: 84.44 Million Passengers in 2025',
+    description: 'Istanbul Airport is one of the largest and most impressive aviation hubs in Europe and the world. In 2025 it welcomed 84.44 million passengers, connecting more than 330 destinations across 120 countries. Covering 76.5 million square metres, the airport features five runways and the capacity to handle up to 148 aircraft movements per hour. Featured by GBR in December 2026.',
+    sourceUrl: 'https://www.instagram.com/generalofficergbr/reel/DhcAEAQMbQT/',
+  },
 ];
